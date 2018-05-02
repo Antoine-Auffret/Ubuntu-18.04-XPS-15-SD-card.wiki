@@ -66,7 +66,7 @@
 3. When the grub appear, quickly hover the option "Install Ubuntu" and press E
 ![Grub USB key](https://github.com/Antoine-Auffret/Ubuntu-18.04-XPS-15-SD-card/blob/master/img/grub-usb-key.jpg "Grub USB key")
 4. Add "nomodeset" after the keyword "splash"
-![Edit grub USB key](https://github.com/Antoine-Auffret/Ubuntu-18.04-XPS-15-SD-card/blob/master/img/edit-grub-usb_key.jpg "Edit grub USB key")
+![Edit grub USB key](https://github.com/Antoine-Auffret/Ubuntu-18.04-XPS-15-SD-card/blob/master/img/edit-grub-usb-key.jpg "Edit grub USB key")
 5. Press F10 to boot on your USB key
 6. When the install comes in, select your language, your keyboard layout, connect to your network
 7. Select "Install third-party software for graphics and Wi-Fi hardware and additional media formats"
