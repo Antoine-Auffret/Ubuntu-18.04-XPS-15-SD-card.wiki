@@ -52,20 +52,28 @@
 ## Configure BIOS settings
 1. Reboot your PC and press F2 at boot up
 2. In "System Configuration", "Miscellaneous Devices", tick "Secure Digital (SD) Card Boot" and "Enable Secure Digital (SD) Card"
+![Miscellaneous Settings](https://github.com/Antoine-Auffret/Ubuntu-18.04-XPS-15-SD-card/blob/master/img/miscellaneous-settings.jpg "Miscellaneous Settings")
 3. In "Secure Boot", "Secure Boot Enable", select "Disabled"
+![Secure Boot](https://github.com/Antoine-Auffret/Ubuntu-18.04-XPS-15-SD-card/blob/master/img/secure-boot.jpg "Secure Boot")
 4. In "POST Behavior, "Fastboot", select "Thorough"
+![Fastboot](https://github.com/Antoine-Auffret/Ubuntu-18.04-XPS-15-SD-card/blob/master/img/fastboot.jpg "Fastboot")
 5. Click on the "Apply" button, then "Save as Custom User Settings?" and "Exit"
 
 ## Install Ubuntu on the SD card
 1. Press F12 at boot up
 2. Select in the menu your USB key and press Enter
+![Boot USB key](https://github.com/Antoine-Auffret/Ubuntu-18.04-XPS-15-SD-card/blob/master/img/boot-usb-key.jpg "Boot USB key")
 3. When the grub appear, quickly hover the option "Install Ubuntu" and press E
+![Grub USB key](https://github.com/Antoine-Auffret/Ubuntu-18.04-XPS-15-SD-card/blob/master/img/grub-usb-key.jpg "Grub USB key")
 4. Add "nomodeset" after the keyword "splash"
+![Edit grub USB key](https://github.com/Antoine-Auffret/Ubuntu-18.04-XPS-15-SD-card/blob/master/img/edit-grub-usb_key.jpg "Edit grub USB key")
 5. Press F10 to boot on your USB key
 6. When the install comes in, select your language, your keyboard layout, connect to your network
 7. Select "Install third-party software for graphics and Wi-Fi hardware and additional media formats"
+![Install software drivers](https://github.com/Antoine-Auffret/Ubuntu-18.04-XPS-15-SD-card/blob/master/img/install-software-drivers.jpg "Install software drivers")
 8. Select "Erase disk and install Ubuntu" and "Install Now"
 9. Before pressing "Continue", double check that partition #1 is MMC/SD card #1 (mmcblk0) as ESP and check that partition 2 is MMC/SD card #1 (mmcblk0) as ext4
+![Format partitions SD card](https://github.com/Antoine-Auffret/Ubuntu-18.04-XPS-15-SD-card/blob/master/img/format-partitions-sd-card.jpg "Format partitions SD card")
 10. Select your time zone and fill in the form for creating your account
 11. Once the installation is finished, reboot your PC and remove your USB key
 
@@ -75,12 +83,15 @@
 3. In "Boot Option Name" choose a name form your SD card, for instance "ubuntu"
 4. In "File Name", select "..." on the right
 5. In your "File System" dropdown menu, select one of them and try to find this path "EFI\ubuntu\grubx64.efi"
+![Boot selection](https://github.com/Antoine-Auffret/Ubuntu-18.04-XPS-15-SD-card/blob/master/img/boot-selection.jpg "Boot selection")
 6. When you found the correct path, press "OK" two times
 7. In the "Boot Sequence" list on the top right hand corner, select your new boot name, for instance "ubuntu" and click on the top arrow to move "ubuntu" all the way up (next time you will boot up your PC, if the SD card  is inserted ubuntu will start otherwise it will be windows, no longer need to press F12 anymore to choose your operating system)
+![Top Ubuntu boot order](https://github.com/Antoine-Auffret/Ubuntu-18.04-XPS-15-SD-card/blob/master/img/top-ubuntu-boot-order.jpg "Top Ubuntu boot order")
 8. Click on the "Apply" button, then "Save as Custom User Settings?" and "Exit"
 9. Once your PC have rebooted and you see a purple screen, press quickly ESC once
 10. When the grub appear, hover the option "Ubuntu" and press E
 11. Add "nomodeset" after the keyword "splash"
+![Edit grub SD card](https://github.com/Antoine-Auffret/Ubuntu-18.04-XPS-15-SD-card/blob/master/img/edit-grub-sd-card.jpg "Edit grub SD card")
 12. Press F10 to boot on your SD card
 13. When the login screen appear, type your password
 
@@ -89,4 +100,5 @@
 2. Search and open the "Software & Updates"
 3. Select "Additional Drivers" tab
 4. Select "Using NVIDIA driver metapackage from nvidia-driver-390" and "Apply Changes"
-5. Reboot your PC with your SD card inserted, you should boot directly on ubuntu and see the login screen
+![Install NVIDIA driver](https://github.com/Antoine-Auffret/Ubuntu-18.04-XPS-15-SD-card/blob/master/img/install-nvidia-driver.jpg "Install NVIDIA driver")
+5. Reboot your PC with your SD card inserted, you should boot directly on Ubuntu and see the login screen
