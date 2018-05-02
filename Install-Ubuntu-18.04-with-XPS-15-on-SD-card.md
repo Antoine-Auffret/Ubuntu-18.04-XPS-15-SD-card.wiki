@@ -19,7 +19,7 @@
 * 16GB, 2400MHz, DDR4; up to 32GB (additional memory sold separately)
 * 512GB PCIe Solid State Drive
 * 15.6" 4K Ultra HD (3840 x 2160) InfinityEdge touch display
-* Killer 1535 802.11ac 2x2 WiFi
+* Killer 1535 802.11ac 2x2 WiFi (Drivers pre-installed on Ubuntu)
 * Bluetooth 4.1
 * Stereo Speaker, Dual Microphones
 * Widescreen HD (720p) webcam with dual array digital microphones
@@ -31,7 +31,7 @@
 * SD Card Reader (SD, SDHC, SDXC)
 * Kensington Lock Slot
 * Full size, backlit chiclet keyboard; 1.3mm travel
-* Fingerprint Reader
+* Fingerprint Reader (Doesn't works on Linux)
 * Precision touchpad, seamless glass integrated button
 * 97WHr 6 cells battery
 * Windows 10 Home 64-bit
